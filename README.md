@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36198648/README.1.md)
+[README.md](https://github.com/user-attachments/files/36198648/README.1.md)
 # Log & Cost Analyzer (`log-cost-analyzer`)
 
 A command-line Python tool that parses application logs (`app.log`) and cloud billing records (`billing.csv`), displays formatted summaries in the terminal, and exports reports to `report.json` and `report.csv`.

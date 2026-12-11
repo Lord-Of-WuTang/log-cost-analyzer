@@ -1,0 +1,51 @@
+{
+  "services": [
+    {
+      "Service": "db",
+      "ERROR": 2,
+      "WARNING": 3
+    },
+    {
+      "Service": "web",
+      "ERROR": 2,
+      "WARNING": 5
+    },
+    {
+      "Service": "payments",
+      "ERROR": 1,
+      "WARNING": 1
+    },
+    {
+      "Service": "auth",
+      "ERROR": 1,
+      "WARNING": 2
+    }
+  ],
+  "teams": [
+    {
+      "Team": "platform",
+      "Total cost": "1646.15",
+      "Total budget": "2050.00",
+      "Over budget?": "No"
+    },
+    {
+      "Team": "data",
+      "Total cost": "1700.80",
+      "Total budget": "1500.00",
+      "Over budget?": "Yes"
+    },
+    {
+      "Team": "analytics",
+      "Total cost": "665.10",
+      "Total budget": "1000.00",
+      "Over budget?": "No"
+    },
+    {
+      "Team": "payments",
+      "Total cost": "1961.05",
+      "Total budget": "1950.00",
+      "Over budget?": "Yes"
+    }
+  ],
+  "malformed_lines_skipped": 2
+}
